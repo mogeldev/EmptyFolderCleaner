@@ -8,7 +8,7 @@ as a **native application without any runtime** for **Windows 10 and 11**
 
 | | |
 |---|---|
-| Version | **0.2.0** |
+| Version | **0.3.0** |
 | Author | **mogeldev** |
 | License | MIT (see [LICENSE](LICENSE)) |
 
