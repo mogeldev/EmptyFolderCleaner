@@ -1,0 +1,3 @@
+# Static C runtime: the exe runs without the Visual C++ redistributable.
+[target.'cfg(target_env = "msvc")']
+rustflags = ["-C", "target-feature=+crt-static"]
