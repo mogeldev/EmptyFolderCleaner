@@ -1,5 +1,7 @@
 # Empty Folder Cleaner (Rust)
 
+[![Build Status](https://github.com/mogeldev/EmptyFolderCleaner/actions/workflows/build.yml/badge.svg)](https://github.com/mogeldev/EmptyFolderCleaner/actions/workflows/build.yml)
+
 Finds empty folders (including entire empty folder trees) and deletes them –
 as a **native application without any runtime** for **Windows 10 and 11**
 (32 and 64 bit).
